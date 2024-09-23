@@ -9,7 +9,7 @@ repository.
     and points at the GitHub public repository.
      - https://readthedocs.org/projects/intersect-architecture/
 
-    ![](../images/rtd-admin-setup-screencap0.png)
+    ![RTD portal](../images/rtd-admin-setup-screencap0.png)
 
 ### RTD Config File
 
@@ -22,4 +22,4 @@ repository.
  3. Each pull-request has a RTD check, which builds/renders the
     PR as it would look online.
 
-    ![](../images/rtd-admin-setup-screencap1.png)
+    ![RTD CI details](../images/rtd-admin-setup-screencap1.png)
